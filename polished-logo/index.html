@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aria. Identity System | Dinesh Reddy Revunuru</title>
+  <meta name="description" content="Identity system for Aria, a personal AI assistant and portfolio navigator. Logo, monogram, icons, and palette." />
+  <link rel="icon" type="image/svg+xml" href="assets/aria-monogram-light.svg" />
+  <style>
+    :root {
+      --page:    #FAFAF8;
+      --orange:  #FA612C;
+      --cream:   #FFF7EA;
+      --ink:     #202020;
+      --black:   #000000;
+      --white:   #FFFFFF;
+      --text:    #1A1A1A;
+      --text-2:  #4A4A4A;
+      --rule:    rgba(32, 32, 32, 0.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-font-smoothing: antialiased; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      letter-spacing: 0.005em;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 96px 32px 120px;
+    }
+
+    /* Typography scale */
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-2);
+      margin: 0 0 20px;
+    }
+
+    h1 {
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: 400;
+      font-size: clamp(44px, 6vw, 72px);
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      color: var(--text);
+      margin: 0 0 28px;
+    }
+    h1 em { font-style: italic; }
+
+    .lede {
+      max-width: 680px;
+      font-size: 19px;
+      line-height: 1.6;
+      color: var(--text);
+      margin: 0;
+    }
+
+    h2 {
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: 400;
+      font-size: 36px;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin: 0 0 12px;
+    }
+
+    h3 {
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: 400;
+      font-size: 22px;
+      letter-spacing: -0.005em;
+      color: var(--text);
+      margin: 0 0 20px;
+    }
+
+    .section-caption {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text-2);
+      max-width: 620px;
+      margin: 0 0 40px;
+    }
+
+    /* Layout */
+    section { margin-top: 96px; }
+    section:first-of-type { margin-top: 0; }
+
+    .subgroup { margin-top: 56px; }
+    .subgroup:first-of-type { margin-top: 32px; }
+
+    hr.rule {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 72px 0 0;
+    }
+
+    /* Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 880px) {
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    /* Logo display panels */
+    .panel {
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      overflow: hidden;
+    }
+    .panel img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      display: block;
+    }
+
+    .panel.rect   { aspect-ratio: 16 / 9; }
+    .panel.square { aspect-ratio: 1 / 1; }
+
+    .panel.cream  { background: var(--cream); border: 1px solid var(--rule); }
+    .panel.white  { background: var(--white); border: 1px solid var(--rule); }
+    .panel.ink    { background: var(--ink); }
+    .panel.black  { background: var(--black); }
+    .panel.orange { background: var(--orange); }
+
+    .panel-meta {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .panel-label {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      margin: 0;
+    }
+    .panel-bg {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+      color: var(--text-2);
+      margin: 0;
+    }
+
+    /* Icons section */
+    .icon-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      align-items: end;
+    }
+    @media (max-width: 720px) {
+      .icon-row { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    .icon-mock {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Favicon standalone */
+    .favicon-large {
+      width: 112px;
+      height: 112px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .favicon-large img { width: 92px; height: 92px; }
+
+    /* iOS app icon */
+    .ios-icon {
+      width: 160px;
+      height: 160px;
+      border-radius: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.14);
+    }
+    .ios-icon img { width: 140px; height: 140px; }
+
+    /* Android adaptive icon */
+    .android-icon {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.14);
+    }
+    .android-icon img { width: 135px; height: 135px; }
+
+    /* Theme modifiers */
+    .theme-light {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+    }
+    .theme-dark {
+      background: var(--ink);
+    }
+
+    .icon-caption {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-align: center;
+      margin: 0;
+    }
+    .icon-size {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 12px;
+      color: var(--text-2);
+      margin: 0;
+      text-align: center;
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 880px) {
+      .palette-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .palette-grid { grid-template-columns: 1fr; }
+    }
+
+    .swatch {
+      border-radius: 12px;
+      min-height: 220px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+    .swatch.orange { background: var(--orange); color: var(--cream); }
+    .swatch.cream  { background: var(--cream); color: var(--text); border: 1px solid var(--rule); }
+    .swatch.ink    { background: var(--ink); color: var(--cream); }
+
+    .swatch .role {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin: 0 0 6px;
+    }
+    .swatch .name {
+      font-size: 22px;
+      font-family: 'Times New Roman', Times, serif;
+      font-style: italic;
+      margin: 0 0 8px;
+    }
+    .swatch .hex {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      opacity: 0.95;
+      margin: 0;
+    }
+
+    /* System note */
+    .system-note {
+      border-left: 3px solid var(--orange);
+      padding: 6px 0 6px 22px;
+      max-width: 720px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    /* Usage list */
+    .usage-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-width: 720px;
+    }
+    .usage-list li {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .usage-list li:last-child { border-bottom: 0; }
+    .usage-list li::before {
+      content: '•';
+      color: var(--orange);
+      font-weight: 700;
+      margin-right: 14px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 120px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--text-2);
+    }
+    @media (max-width: 600px) {
+      footer { flex-direction: column; gap: 8px; }
+    }
+
+    /* Exception flag */
+    .exception-flag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      border: 1px solid var(--orange);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO -->
+    <header>
+      <p class="eyebrow">HCI 472 · Logo Assignment · Spring 2026</p>
+      <h1>Aria. <em>An identity system.</em></h1>
+      <p class="lede">
+        Aria is a personal AI assistant and portfolio navigator. The identity is built around a single recurring element: an orange dot. It anchors as a period in the monogram, replaces the tittle of the <em>i</em> in the wordmark, and lives as a pupil in the eye mark. The same signature playing different parts across lockups.
+      </p>
+    </header>
+
+    <hr class="rule" />
+
+    <!-- WORDMARK -->
+    <section>
+      <h2>Wordmark</h2>
+      <p class="section-caption">The primary mark. An upright italic serif weighted for editorial confidence. Sits naturally in a horizontal rectangle for headers, signatures, and sign-offs.</p>
+
+      <div class="subgroup">
+        <h3>Standard variants</h3>
+        <div class="grid-3">
+          <div>
+            <div class="panel rect cream">
+              <img src="assets/aria-wordmark-light.svg" alt="Aria wordmark in color" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Colored</p>
+              <p class="panel-bg">on Cream #FFF7EA</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel rect white">
+              <img src="assets/aria-wordmark-bw.svg" alt="Aria wordmark in pure black and white" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Black &amp; White</p>
+              <p class="panel-bg">on White #FFFFFF</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel rect black">
+              <img src="assets/aria-wordmark-inverse.svg" alt="Aria wordmark inverse" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Inverse</p>
+              <p class="panel-bg">on Black #000000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="subgroup">
+        <h3>Color inverse and exception</h3>
+        <div class="grid-2">
+          <div>
+            <div class="panel rect ink">
+              <img src="assets/aria-wordmark-dark.svg" alt="Aria wordmark, color inverse on ink" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Color Inverse</p>
+              <p class="panel-bg">on Ink #202020</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel rect orange">
+              <img src="assets/aria-wordmark-orange.svg" alt="Aria wordmark on brand orange" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Brand Orange <span class="exception-flag">Exception</span></p>
+              <p class="panel-bg">on Orange #FA612C</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- MONOGRAM -->
+    <section>
+      <h2>Monogram</h2>
+      <p class="section-caption">For tight spaces and signature use. Square format. The dot drops to the baseline and reads as a period. Declarative, terminating, signing off.</p>
+
+      <div class="subgroup">
+        <h3>Standard variants</h3>
+        <div class="grid-3">
+          <div>
+            <div class="panel square cream">
+              <img src="assets/aria-monogram-light.svg" alt="Aria monogram in color" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Colored</p>
+              <p class="panel-bg">on Cream #FFF7EA</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel square white">
+              <img src="assets/aria-monogram-bw.svg" alt="Aria monogram in pure black and white" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Black &amp; White</p>
+              <p class="panel-bg">on White #FFFFFF</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel square black">
+              <img src="assets/aria-monogram-inverse.svg" alt="Aria monogram inverse" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Inverse</p>
+              <p class="panel-bg">on Black #000000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="subgroup">
+        <h3>Color inverse and exception</h3>
+        <div class="grid-2">
+          <div>
+            <div class="panel square ink">
+              <img src="assets/aria-monogram-dark.svg" alt="Aria monogram, color inverse on ink" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Color Inverse</p>
+              <p class="panel-bg">on Ink #202020</p>
+            </div>
+          </div>
+          <div>
+            <div class="panel square orange">
+              <img src="assets/aria-monogram-orange.svg" alt="Aria monogram on brand orange" />
+            </div>
+            <div class="panel-meta">
+              <p class="panel-label">Brand Orange <span class="exception-flag">Exception</span></p>
+              <p class="panel-bg">on Orange #FA612C</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- ICONS -->
+    <section>
+      <h2>Icons</h2>
+      <p class="section-caption">The monogram functions as the system's icon at every scale, from a 32-pixel favicon to a full home-screen app tile. Cream for light theme, ink for dark theme. No orange on device surfaces.</p>
+
+      <!-- Light Theme -->
+      <div class="subgroup">
+        <h3>Light theme</h3>
+        <div class="icon-row">
+          <div class="icon-mock">
+            <div class="favicon-large theme-light">
+              <img src="assets/aria-monogram-light.svg" alt="Aria favicon, light theme" />
+            </div>
+            <p class="icon-caption">Favicon</p>
+            <p class="icon-size">32 × 32 px</p>
+          </div>
+
+          <div class="icon-mock">
+            <div class="ios-icon theme-light">
+              <img src="assets/aria-monogram-light.svg" alt="Aria iOS app icon, light theme" />
+            </div>
+            <p class="icon-caption">Mobile, iOS</p>
+            <p class="icon-size">1024 × 1024, rounded</p>
+          </div>
+
+          <div class="icon-mock">
+            <div class="android-icon theme-light">
+              <img src="assets/aria-monogram-light.svg" alt="Aria Android app icon, light theme" />
+            </div>
+            <p class="icon-caption">Mobile, Android</p>
+            <p class="icon-size">512 × 512, adaptive</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dark Theme -->
+      <div class="subgroup">
+        <h3>Dark theme</h3>
+        <div class="icon-row">
+          <div class="icon-mock">
+            <div class="favicon-large theme-dark">
+              <img src="assets/aria-monogram-dark.svg" alt="Aria favicon, dark theme" />
+            </div>
+            <p class="icon-caption">Favicon</p>
+            <p class="icon-size">32 × 32 px</p>
+          </div>
+
+          <div class="icon-mock">
+            <div class="ios-icon theme-dark">
+              <img src="assets/aria-monogram-dark.svg" alt="Aria iOS app icon, dark theme" />
+            </div>
+            <p class="icon-caption">Mobile, iOS</p>
+            <p class="icon-size">1024 × 1024, rounded</p>
+          </div>
+
+          <div class="icon-mock">
+            <div class="android-icon theme-dark">
+              <img src="assets/aria-monogram-dark.svg" alt="Aria Android app icon, dark theme" />
+            </div>
+            <p class="icon-caption">Mobile, Android</p>
+            <p class="icon-size">512 × 512, adaptive</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- PALETTE -->
+    <section>
+      <h2>Palette</h2>
+      <p class="section-caption">Three colors, three roles. No tints, no shades, no gradients. Restraint is the discipline.</p>
+
+      <div class="palette-grid">
+        <div class="swatch orange">
+          <p class="role">Signature</p>
+          <p class="name">Orange</p>
+          <p class="hex">#FA612C</p>
+        </div>
+        <div class="swatch cream">
+          <p class="role">Surface</p>
+          <p class="name">Cream</p>
+          <p class="hex">#FFF7EA</p>
+        </div>
+        <div class="swatch ink">
+          <p class="role">Mark</p>
+          <p class="name">Ink</p>
+          <p class="hex">#202020</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- CONCEPT -->
+    <section>
+      <h2>The dot</h2>
+      <p class="system-note">
+        The orange dot is the unifying element of the system. It performs different roles in different lockups, a period in the monogram, a tittle in the wordmark, a pupil in the eye mark, but it is always the same dot. Same scale relative to its companion form. Same color. Same role: the moment of voice in an otherwise quiet typography.
+      </p>
+    </section>
+
+    <!-- USAGE -->
+    <section>
+      <h2>Usage</h2>
+      <p class="section-caption">Three rules for using the marks well.</p>
+
+      <ul class="usage-list">
+        <li>Pick the variant that matches the background. Do not recolor the mark.</li>
+        <li>Keep the dot in its original position and size relative to the letterform.</li>
+        <li>Reserve the Brand Orange backdrop for moments of brand emphasis, not as a default.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Dinesh Reddy Revunuru</span>
+      <span>HCI 472 · Spring 2026</span>
+    </footer>
+
+  </div>
+</body>
+</html>
