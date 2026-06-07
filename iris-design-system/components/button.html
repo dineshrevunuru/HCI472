@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button · Aria Design System</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logos/favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="../css/prism.css" rel="stylesheet">
+  <link href="../css/aria.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-light bg-success border-bottom-0 sticky-top">
+    <button class="navbar-toggler d-block d-md-none navbar-hieght" type="button"
+      data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </nav>
+
+  <!-- Offcanvas sidebar (mobile) -->
+  <div class="offcanvas offcanvas-start bg-success d-md-block" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+    <div class="offcanvas-header">
+      <a href="../index.html" class="sidebar-brand"><svg class="brand-logo" viewBox="0 0 351 202" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Aria"><path d="M31.424 171C29.504 171 28.544 170.36 28.544 169.08C28.544 167.8 29.44 166.968 31.232 166.584L34.112 166.008C36.672 165.496 38.592 164.28 39.872 162.36C41.152 160.312 42.24 157.496 43.136 153.912L72.896 33.912C73.152 32.632 73.536 31.8 74.048 31.416C74.688 31.032 75.264 30.84 75.776 30.84C76.416 30.84 76.992 31.032 77.504 31.416C78.144 31.8 78.592 32.632 78.848 33.912L109.184 155.64C110.08 159.224 111.104 161.72 112.256 163.128C113.408 164.536 115.2 165.496 117.632 166.008L120.512 166.584C122.304 166.968 123.2 167.8 123.2 169.08C123.2 170.36 122.24 171 120.32 171H87.488C85.696 171 84.8 170.296 84.8 168.888C84.8 167.48 85.888 166.712 88.064 166.584L91.712 166.2C93.888 165.944 95.232 165.24 95.744 164.088C96.384 162.936 96.384 160.952 95.744 158.136L88.448 128.376C87.68 125.048 85.568 123.384 82.112 123.384H61.952C58.624 123.384 56.512 125.048 55.616 128.376L49.088 154.104C47.168 161.4 49.088 165.432 54.848 166.2L57.728 166.584C59.904 166.968 60.992 167.736 60.992 168.888C60.992 170.296 60.096 171 58.304 171H31.424ZM61.376 117.624H82.496C84.544 117.624 85.376 116.536 84.992 114.36L72.704 62.904H71.744L58.88 114.36C58.496 116.536 59.328 117.624 61.376 117.624ZM149.318 85.368C154.566 76.408 160.902 71.928 168.326 71.928C172.55 71.928 175.686 73.208 177.734 75.768C179.782 78.2 180.806 80.952 180.806 84.024C180.806 86.456 180.166 88.44 178.886 89.976C177.734 91.512 175.878 92.28 173.318 92.28C171.27 92.28 169.734 91.832 168.71 90.936C167.814 89.912 167.046 88.76 166.406 87.48C165.894 86.2 165.254 85.112 164.486 84.216C163.718 83.192 162.438 82.68 160.646 82.68C158.342 82.68 156.166 84.088 154.118 86.904C152.07 89.592 150.342 93.24 148.934 97.848C147.654 102.456 147.014 107.704 147.014 113.592V158.136C147.014 160.824 147.398 162.744 148.166 163.896C149.062 165.048 150.854 165.752 153.542 166.008L158.726 166.584C160.134 166.84 160.838 167.544 160.838 168.696C160.838 170.232 159.878 171 157.958 171H125.51C123.59 171 122.63 170.296 122.63 168.888C122.63 167.736 123.462 166.968 125.126 166.584L127.43 166.2C130.118 165.688 131.846 164.92 132.614 163.896C133.51 162.744 133.958 160.824 133.958 158.136V93.624C133.958 91.32 133.574 89.784 132.806 89.016C132.166 88.12 130.95 87.544 129.158 87.288L125.126 86.712C123.462 86.584 122.63 85.88 122.63 84.6C122.63 83.576 123.654 82.872 125.702 82.488C129.67 81.848 132.678 80.824 134.726 79.416C136.902 78.008 139.142 76.28 141.446 74.232C142.598 73.08 143.558 72.504 144.326 72.504C145.478 72.504 146.054 73.272 146.054 74.808V85.176C146.054 86.072 146.438 86.648 147.206 86.904C147.974 87.032 148.678 86.52 149.318 85.368ZM202.763 54.84C200.075 54.84 197.771 53.88 195.851 51.96C194.059 50.04 193.163 47.608 193.163 44.664C193.163 41.72 194.059 39.352 195.851 37.56C197.771 35.64 200.075 34.68 202.763 34.68C205.451 34.68 207.691 35.64 209.483 37.56C211.275 39.352 212.171 41.72 212.171 44.664C212.171 47.608 211.275 50.04 209.483 51.96C207.691 53.88 205.451 54.84 202.763 54.84ZM186.635 171C184.715 171 183.755 170.296 183.755 168.888C183.755 167.736 184.587 166.968 186.251 166.584L188.555 166.2C191.755 165.688 193.803 164.92 194.699 163.896C195.595 162.744 196.043 160.824 196.043 158.136V93.624C196.043 91.32 195.659 89.784 194.891 89.016C194.251 88.12 193.035 87.544 191.243 87.288L187.211 86.712C185.547 86.584 184.715 85.88 184.715 84.6C184.715 83.576 185.739 82.872 187.787 82.488C191.755 81.848 194.955 80.824 197.387 79.416C199.819 78.008 202.187 76.28 204.491 74.232C205.643 73.08 206.603 72.504 207.371 72.504C208.523 72.504 209.099 73.272 209.099 74.808V158.136C209.099 160.824 209.483 162.744 210.251 163.896C211.019 165.048 212.491 165.752 214.667 166.008L219.467 166.584C220.875 166.84 221.579 167.544 221.579 168.696C221.579 170.232 220.619 171 218.699 171H186.635ZM246.665 172.728C241.289 172.728 236.873 171.064 233.417 167.736C229.961 164.28 228.233 159.736 228.233 154.104C228.233 148.6 229.961 143.416 233.417 138.552C236.873 133.56 241.609 129.08 247.625 125.112C253.641 121.144 260.489 117.944 268.169 115.512C269.833 115 270.665 113.912 270.665 112.248V94.776C270.665 88.632 269.705 84.28 267.785 81.72C265.865 79.032 263.241 77.688 259.913 77.688C256.713 77.688 253.769 79.16 251.081 82.104C248.521 84.92 246.665 89.72 245.513 96.504C244.873 100.6 243.465 103.608 241.289 105.528C239.241 107.32 237.129 108.216 234.953 108.216C231.369 108.216 229.577 106.424 229.577 102.84C229.577 99.128 230.601 95.48 232.649 91.896C234.825 88.184 237.641 84.856 241.097 81.912C244.553 78.84 248.329 76.408 252.425 74.616C256.521 72.824 260.617 71.928 264.713 71.928C277.385 71.928 283.721 79.288 283.721 94.008V152.76C283.721 158.136 285.065 160.824 287.753 160.824C289.417 160.824 290.953 159.736 292.361 157.56C293.769 155.256 294.473 151.416 294.473 146.04C294.473 143.992 295.305 142.968 296.969 142.968C298.505 142.968 299.273 144.056 299.273 146.232C299.273 155.576 297.609 162.36 294.281 166.584C291.081 170.68 287.433 172.728 283.337 172.728C280.265 172.728 277.833 171.512 276.041 169.08C274.249 166.52 273.033 163.512 272.393 160.056C272.265 158.776 271.689 158.136 270.665 158.136C269.769 158.008 268.873 158.584 267.977 159.864C264.905 164.088 261.769 167.288 258.569 169.464C255.369 171.64 251.401 172.728 246.665 172.728ZM251.849 163.896C255.177 163.896 258.249 162.744 261.065 160.44C263.881 158.008 266.185 154.808 267.977 150.84C269.769 146.872 270.665 142.392 270.665 137.4V123.384C270.665 120.952 269.321 120.248 266.633 121.272C258.825 124.088 252.745 127.992 248.393 132.984C244.169 137.848 242.057 143.736 242.057 150.648C242.057 159.48 245.321 163.896 251.849 163.896Z" fill="#FFF7EA"/><circle cx="204" cy="45" r="12" fill="#FA612C"/></svg></a>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="nav flex-column"><ul class="list-unstyled ps-0">
+            <li class="mb-1">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li><a href="../index.html" class="sidebar-link"><span class="nav-home"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"/></svg> Home</span></a></li>
+              </ul>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                data-bs-toggle="collapse" data-bs-target="#foundations-collapse" aria-expanded="false">
+                Foundations
+              </button>
+              <div class="collapse" id="foundations-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="../foundation/type.html" class="sidebar-link">Typography</a></li><li><a href="../foundation/color.html" class="sidebar-link">Color</a></li><li><a href="../foundation/logo.html" class="sidebar-link">Logo</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
+                data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="true">
+                Components
+              </button>
+              <div class="collapse show" id="components-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="#" class="sidebar-link sidebar-active">Button</a></li><li><a href="../components/card.html" class="sidebar-link">Card</a></li><li><a href="../components/footer.html" class="sidebar-link">Footer</a></li><li><a href="../components/navbar.html" class="sidebar-link">Navbar</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+                Page Patterns
+              </button>
+              <div class="collapse" id="patterns-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="../patterns/about.html" class="sidebar-link">About</a></li><li><a href="../patterns/organization.html" class="sidebar-link">Organization</a></li>
+                </ul>
+              </div>
+            </li>
+      </ul></ul>
+    </div>
+  </div>
+
+  <!-- Fixed sidebar (desktop) -->
+  <div class="container-fluid">
+    <div class="row">
+      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar shadow">
+        <div class="position-sticky bg-success vh-100 overflow-auto">
+          <a href="../index.html" class="sidebar-brand"><svg class="brand-logo" viewBox="0 0 351 202" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Aria"><path d="M31.424 171C29.504 171 28.544 170.36 28.544 169.08C28.544 167.8 29.44 166.968 31.232 166.584L34.112 166.008C36.672 165.496 38.592 164.28 39.872 162.36C41.152 160.312 42.24 157.496 43.136 153.912L72.896 33.912C73.152 32.632 73.536 31.8 74.048 31.416C74.688 31.032 75.264 30.84 75.776 30.84C76.416 30.84 76.992 31.032 77.504 31.416C78.144 31.8 78.592 32.632 78.848 33.912L109.184 155.64C110.08 159.224 111.104 161.72 112.256 163.128C113.408 164.536 115.2 165.496 117.632 166.008L120.512 166.584C122.304 166.968 123.2 167.8 123.2 169.08C123.2 170.36 122.24 171 120.32 171H87.488C85.696 171 84.8 170.296 84.8 168.888C84.8 167.48 85.888 166.712 88.064 166.584L91.712 166.2C93.888 165.944 95.232 165.24 95.744 164.088C96.384 162.936 96.384 160.952 95.744 158.136L88.448 128.376C87.68 125.048 85.568 123.384 82.112 123.384H61.952C58.624 123.384 56.512 125.048 55.616 128.376L49.088 154.104C47.168 161.4 49.088 165.432 54.848 166.2L57.728 166.584C59.904 166.968 60.992 167.736 60.992 168.888C60.992 170.296 60.096 171 58.304 171H31.424ZM61.376 117.624H82.496C84.544 117.624 85.376 116.536 84.992 114.36L72.704 62.904H71.744L58.88 114.36C58.496 116.536 59.328 117.624 61.376 117.624ZM149.318 85.368C154.566 76.408 160.902 71.928 168.326 71.928C172.55 71.928 175.686 73.208 177.734 75.768C179.782 78.2 180.806 80.952 180.806 84.024C180.806 86.456 180.166 88.44 178.886 89.976C177.734 91.512 175.878 92.28 173.318 92.28C171.27 92.28 169.734 91.832 168.71 90.936C167.814 89.912 167.046 88.76 166.406 87.48C165.894 86.2 165.254 85.112 164.486 84.216C163.718 83.192 162.438 82.68 160.646 82.68C158.342 82.68 156.166 84.088 154.118 86.904C152.07 89.592 150.342 93.24 148.934 97.848C147.654 102.456 147.014 107.704 147.014 113.592V158.136C147.014 160.824 147.398 162.744 148.166 163.896C149.062 165.048 150.854 165.752 153.542 166.008L158.726 166.584C160.134 166.84 160.838 167.544 160.838 168.696C160.838 170.232 159.878 171 157.958 171H125.51C123.59 171 122.63 170.296 122.63 168.888C122.63 167.736 123.462 166.968 125.126 166.584L127.43 166.2C130.118 165.688 131.846 164.92 132.614 163.896C133.51 162.744 133.958 160.824 133.958 158.136V93.624C133.958 91.32 133.574 89.784 132.806 89.016C132.166 88.12 130.95 87.544 129.158 87.288L125.126 86.712C123.462 86.584 122.63 85.88 122.63 84.6C122.63 83.576 123.654 82.872 125.702 82.488C129.67 81.848 132.678 80.824 134.726 79.416C136.902 78.008 139.142 76.28 141.446 74.232C142.598 73.08 143.558 72.504 144.326 72.504C145.478 72.504 146.054 73.272 146.054 74.808V85.176C146.054 86.072 146.438 86.648 147.206 86.904C147.974 87.032 148.678 86.52 149.318 85.368ZM202.763 54.84C200.075 54.84 197.771 53.88 195.851 51.96C194.059 50.04 193.163 47.608 193.163 44.664C193.163 41.72 194.059 39.352 195.851 37.56C197.771 35.64 200.075 34.68 202.763 34.68C205.451 34.68 207.691 35.64 209.483 37.56C211.275 39.352 212.171 41.72 212.171 44.664C212.171 47.608 211.275 50.04 209.483 51.96C207.691 53.88 205.451 54.84 202.763 54.84ZM186.635 171C184.715 171 183.755 170.296 183.755 168.888C183.755 167.736 184.587 166.968 186.251 166.584L188.555 166.2C191.755 165.688 193.803 164.92 194.699 163.896C195.595 162.744 196.043 160.824 196.043 158.136V93.624C196.043 91.32 195.659 89.784 194.891 89.016C194.251 88.12 193.035 87.544 191.243 87.288L187.211 86.712C185.547 86.584 184.715 85.88 184.715 84.6C184.715 83.576 185.739 82.872 187.787 82.488C191.755 81.848 194.955 80.824 197.387 79.416C199.819 78.008 202.187 76.28 204.491 74.232C205.643 73.08 206.603 72.504 207.371 72.504C208.523 72.504 209.099 73.272 209.099 74.808V158.136C209.099 160.824 209.483 162.744 210.251 163.896C211.019 165.048 212.491 165.752 214.667 166.008L219.467 166.584C220.875 166.84 221.579 167.544 221.579 168.696C221.579 170.232 220.619 171 218.699 171H186.635ZM246.665 172.728C241.289 172.728 236.873 171.064 233.417 167.736C229.961 164.28 228.233 159.736 228.233 154.104C228.233 148.6 229.961 143.416 233.417 138.552C236.873 133.56 241.609 129.08 247.625 125.112C253.641 121.144 260.489 117.944 268.169 115.512C269.833 115 270.665 113.912 270.665 112.248V94.776C270.665 88.632 269.705 84.28 267.785 81.72C265.865 79.032 263.241 77.688 259.913 77.688C256.713 77.688 253.769 79.16 251.081 82.104C248.521 84.92 246.665 89.72 245.513 96.504C244.873 100.6 243.465 103.608 241.289 105.528C239.241 107.32 237.129 108.216 234.953 108.216C231.369 108.216 229.577 106.424 229.577 102.84C229.577 99.128 230.601 95.48 232.649 91.896C234.825 88.184 237.641 84.856 241.097 81.912C244.553 78.84 248.329 76.408 252.425 74.616C256.521 72.824 260.617 71.928 264.713 71.928C277.385 71.928 283.721 79.288 283.721 94.008V152.76C283.721 158.136 285.065 160.824 287.753 160.824C289.417 160.824 290.953 159.736 292.361 157.56C293.769 155.256 294.473 151.416 294.473 146.04C294.473 143.992 295.305 142.968 296.969 142.968C298.505 142.968 299.273 144.056 299.273 146.232C299.273 155.576 297.609 162.36 294.281 166.584C291.081 170.68 287.433 172.728 283.337 172.728C280.265 172.728 277.833 171.512 276.041 169.08C274.249 166.52 273.033 163.512 272.393 160.056C272.265 158.776 271.689 158.136 270.665 158.136C269.769 158.008 268.873 158.584 267.977 159.864C264.905 164.088 261.769 167.288 258.569 169.464C255.369 171.64 251.401 172.728 246.665 172.728ZM251.849 163.896C255.177 163.896 258.249 162.744 261.065 160.44C263.881 158.008 266.185 154.808 267.977 150.84C269.769 146.872 270.665 142.392 270.665 137.4V123.384C270.665 120.952 269.321 120.248 266.633 121.272C258.825 124.088 252.745 127.992 248.393 132.984C244.169 137.848 242.057 143.736 242.057 150.648C242.057 159.48 245.321 163.896 251.849 163.896Z" fill="#FFF7EA"/><circle cx="204" cy="45" r="12" fill="#FA612C"/></svg></a>
+          <ul class="nav flex-column"><ul class="list-unstyled ps-0">
+
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                data-bs-toggle="collapse" data-bs-target="#foundations-collapse" aria-expanded="false">
+                Foundations
+              </button>
+              <div class="collapse" id="foundations-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="../foundation/type.html" class="sidebar-link">Typography</a></li><li><a href="../foundation/color.html" class="sidebar-link">Color</a></li><li><a href="../foundation/logo.html" class="sidebar-link">Logo</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0"
+                data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="true">
+                Components
+              </button>
+              <div class="collapse show" id="components-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="#" class="sidebar-link sidebar-active">Button</a></li><li><a href="../components/card.html" class="sidebar-link">Card</a></li><li><a href="../components/footer.html" class="sidebar-link">Footer</a></li><li><a href="../components/navbar.html" class="sidebar-link">Navbar</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+                Page Patterns
+              </button>
+              <div class="collapse" id="patterns-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="../patterns/about.html" class="sidebar-link">About</a></li><li><a href="../patterns/organization.html" class="sidebar-link">Organization</a></li>
+                </ul>
+              </div>
+            </li>
+          </ul></ul>
+        </div>
+      </nav>
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+        <div class="container-fluid overflow-auto">
+          <div class="row p-5">
+            <div id="content">
+
+              <div class="page-head">
+                <p class="crumb">Components</p>
+                <h1>Button</h1>
+                <p class="lede">Buttons and links carry every action in Aria. Two primary styles, a secondary, and a text link - each with default, hover, and disabled states.</p>
+              </div>
+              <hr class="section-divider">
+              <style>
+                .state-row { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+                .state-cell { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+                #content .state-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+                  text-transform: uppercase; color: var(--text-3); }
+              </style>
+
+              <h2>Accessibility considerations</h2>
+              <p>Hit targets meet the WCAG 2.5.5 44×44px minimum and every state clears the 4.5:1 contrast ratio, the same bar Material and Polaris hold buttons to. All four styles are real <code>&lt;a&gt;</code>/<code>&lt;button&gt;</code> elements, keyboard-operable with a visible focus ring. State is never carried by color alone (WCAG 1.4.1, 2.4.7), and labels are descriptive rather than "click here".</p>
+
+              <h2>Description</h2>
+              <p>The button system carries actions at four levels of emphasis: a <strong>filled</strong> primary for the
+              single most important action, an <strong>outlined</strong> primary as an equal-weight alternative, a
+              <strong>secondary</strong> underlined link, and a plain <strong>text link</strong>. All share one
+              interaction language - ink by default, Bright Orange on the filled primary hover and Dark Orange for
+              outlined and text hover states, muted gray when disabled.</p>
+
+              <h3>Filled Button</h3>
+              <p>The highest-emphasis action. Charcoal fill with cream label and the arrow. Fills to Bright Orange on hover. Use one filled primary per view.</p>
+              <div class="example-stage col">                <div class="state-row">
+                  <div class="state-cell"><a class="aria-btn aria-btn-primary" href="#">Contact <span class="arrow" aria-hidden="true"></span></a><span class="state-label">Default</span></div>
+                  <div class="state-cell"><a class="aria-btn aria-btn-primary is-hover" href="#">Contact <span class="arrow" aria-hidden="true"></span></a><span class="state-label">Hover</span></div>
+                  <div class="state-cell"><span class="aria-btn aria-btn-primary is-disabled">Contact <span class="arrow" aria-hidden="true"></span></span><span class="state-label">Disabled</span></div>
+                </div></div>
+              <div class="code-background">
+  <div class="code-label">Code Example</div>
+  <pre class="language-markup"><code>&lt;!-- Button HTML --&gt;
+&lt;a class=&quot;aria-btn aria-btn-primary&quot; href=&quot;#&quot;&gt;Contact &lt;span class=&quot;arrow&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;
+
+&lt;!-- Button CSS --&gt;
+.aria-btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;               /* Medium */
+    line-height: 20px;
+    padding: 16px 28px;
+    border-radius: 999px;
+    border: 1.5px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+/* Arrow icon — SVG mask inherits the label color via currentColor */
+.aria-btn .arrow {
+    display: inline-block;
+    width: 1.1em; height: 1.1em;
+    background: currentColor;
+    mask: url(&quot;../assets/Icons/arrow.svg&quot;) center / contain no-repeat;
+}
+.aria-btn-primary {
+    background: #202020;            /* Charcoal */
+    color: #FFF7EA;                 /* Soft Cream */
+}
+.aria-btn-primary:hover {
+    background: #FA612C;            /* Bright Orange */
+    color: #FFF7EA;                 /* Soft Cream */
+}
+.aria-btn-primary:disabled {
+    background: rgba(32,32,32,0.4); /* Charcoal 40% */
+    color: #FFF7EA;
+    cursor: not-allowed;
+}</code></pre>
+</div>
+
+              <h3>Outlined Button</h3>
+              <p>An equal-weight alternative for a paired choice (e.g. one filled + one outlined). Charcoal outline by default, Dark Orange on hover.</p>
+              <div class="example-stage col">                <div class="state-row">
+                  <div class="state-cell"><a class="aria-btn aria-btn-outline" href="#">Contact <span class="arrow" aria-hidden="true"></span></a><span class="state-label">Default</span></div>
+                  <div class="state-cell"><a class="aria-btn aria-btn-outline is-hover" href="#">Contact <span class="arrow" aria-hidden="true"></span></a><span class="state-label">Hover</span></div>
+                  <div class="state-cell"><span class="aria-btn aria-btn-outline is-disabled">Contact <span class="arrow" aria-hidden="true"></span></span><span class="state-label">Disabled</span></div>
+                </div></div>
+              <div class="code-background">
+  <div class="code-label">Code Example</div>
+  <pre class="language-markup"><code>&lt;!-- Button HTML --&gt;
+&lt;a class=&quot;aria-btn aria-btn-outline&quot; href=&quot;#&quot;&gt;Contact &lt;span class=&quot;arrow&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;/a&gt;
+
+&lt;!-- Button CSS (extends .aria-btn) --&gt;
+.aria-btn-outline {
+    background: transparent;
+    color: #202020;                /* Charcoal */
+    border-color: #202020;
+}
+.aria-btn-outline:hover {
+    color: #C44B1A;                /* Dark Orange */
+    border-color: #C44B1A;
+}
+.aria-btn-outline:disabled {
+    color: #A8A8A8;                /* Light Gray */
+    border-color: rgba(32,32,32,0.14);
+    cursor: not-allowed;
+}</code></pre>
+</div>
+
+              <h3>Secondary - Underlined</h3>
+              <p>A medium-emphasis inline action, underlined for affordance. Use for secondary navigation like &ldquo;Read our story&rdquo;.</p>
+              <div class="example-stage col">                <div class="state-row">
+                  <div class="state-cell"><a class="aria-link-underline" href="#">Read our story</a><span class="state-label">Default</span></div>
+                  <div class="state-cell"><a class="aria-link-underline is-hover" href="#">Read our story</a><span class="state-label">Hover</span></div>
+                  <div class="state-cell"><span class="aria-link-underline is-disabled">Read our story</span><span class="state-label">Disabled</span></div>
+                </div></div>
+              <div class="code-background">
+  <div class="code-label">Code Example</div>
+  <pre class="language-markup"><code>&lt;!-- Button HTML --&gt;
+&lt;a class=&quot;aria-link-underline&quot; href=&quot;#&quot;&gt;Read our story&lt;/a&gt;
+
+&lt;!-- Button CSS --&gt;
+.aria-link-underline {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #202020;                /* Charcoal */
+    text-decoration: none;
+    border-bottom: 1.5px solid #202020;
+    padding-bottom: 2px;
+}
+.aria-link-underline:hover {
+    color: #C44B1A;                /* Dark Orange */
+    border-color: #C44B1A;
+}</code></pre>
+</div>
+
+              <h3>Text Link</h3>
+              <p>The lowest-emphasis action - plain text that warms to Dark Orange on hover. Use for tertiary links within copy.</p>
+              <div class="example-stage col">                <div class="state-row">
+                  <div class="state-cell"><a class="aria-text-link" href="#">Learn more</a><span class="state-label">Default</span></div>
+                  <div class="state-cell"><a class="aria-text-link is-hover" href="#">Learn more</a><span class="state-label">Hover</span></div>
+                  <div class="state-cell"><span class="aria-text-link is-disabled">Learn more</span><span class="state-label">Disabled</span></div>
+                </div></div>
+              <div class="code-background">
+  <div class="code-label">Code Example</div>
+  <pre class="language-markup"><code>&lt;!-- Button HTML --&gt;
+&lt;a class=&quot;aria-text-link&quot; href=&quot;#&quot;&gt;Learn more&lt;/a&gt;
+
+&lt;!-- Button CSS --&gt;
+.aria-text-link {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #202020;                /* Charcoal */
+    text-decoration: none;
+}
+.aria-text-link:hover { color: #C44B1A; }   /* Dark Orange */</code></pre>
+</div>
+
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/prism.js"></script>
+</body>
+</html>

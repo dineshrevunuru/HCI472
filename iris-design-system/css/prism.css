@@ -1,0 +1,22 @@
+/* Aria code theme — single dark-grey text color for readability (no syntax
+   coloring). Comments are italic (not recolored) for subtle distinction. */
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #424242;
+  text-shadow: none;
+  font-family: 'SFMono-Regular', 'Courier New', Courier, monospace;
+  direction: ltr; text-align: left; white-space: pre;
+  word-spacing: normal; word-break: normal;
+  -moz-tab-size: 2; -o-tab-size: 2; tab-size: 2;
+  -webkit-hyphens: none; hyphens: none;
+}
+/* All tokens share the one dark-grey color */
+.token.comment, .token.prolog, .token.doctype, .token.cdata,
+.token.punctuation, .token.tag, .token.tag .punctuation,
+.token.attr-name, .token.attr-value, .token.string,
+.token.attr-value .punctuation, .token.boolean, .token.number,
+.token.keyword, .token.selector, .token.property, .token.important {
+  color: #424242;
+}
+.token.comment, .token.prolog, .token.doctype, .token.cdata { font-style: italic; }
+.token.namespace { opacity: .7; }
